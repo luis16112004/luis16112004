@@ -17,11 +17,11 @@ Soy ingeniero de software y construyo **apps móviles y web completas**: diseño
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/luis16112004/GeoPulso-showcase"><img src="assets/proyectos/geopulso.jpg" width="100%" alt="Panel de GeoPulso"></a>
-      <h3>GeoPulso</h3>
+      <img src="assets/proyectos/app-encuestas.jpg" width="100%" alt="Panel principal de la app de encuestas en campo">
+      <h3>App de encuestas en campo</h3>
       <p>App Android para equipos de encuestas en campo: captura sin conexión, rutas GPS, metas por cuadrilla, mapa de calor por municipio y distrito, y reportes en Excel y PDF generados en el teléfono.</p>
       <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white" alt="Firebase"></p>
-      <a href="https://github.com/luis16112004/GeoPulso-showcase"><b>Ver el proyecto →</b></a>
+      <i>Proyecto privado: diseño y desarrollo completos.</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/luis16112004/SalonFlow-showcase"><img src="assets/proyectos/salonflow.jpg" width="100%" alt="Agenda semanal y página de reservas de SalonFlow"></a>
